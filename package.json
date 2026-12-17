@@ -2,6 +2,7 @@
   "name": "chai_aur_backend",
   "version": "1.0.0",
   "description": "to study a backend",
+  "type":"module",
   "keywords": [
     "javascripts",
     "backend"
